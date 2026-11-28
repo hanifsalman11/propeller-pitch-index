@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/propeller-pitch-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>200 HP V6 Outboard (1.86 Ratio) on Deep-V Center Console Propeller Pitch, Slip % & WOT RPM Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/propeller-pitch-index/200-hp-v6-outboard-186-ratio-on-deep-v-center-console-propeller-pitch-slip-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/propeller-pitch-index/200-hp-v6-outboard-186-ratio-on-deep-v-center-console-propeller-pitch-slip-calculator.html</guid>
+      <description>Calculate exact boat propeller pitch (14.5" × 17" 3-blade / 15" 4-blade), GPS speed (44.9 MPH @ 5,800 RPM), 1.86:1 gear ratio, and 10.5% prop slip for 200 HP V6 Outboard (1.86 Ratio) on Deep-V Center Console.</description>
+    </item>
+    <item>
       <title>200 HP V6 Outboard (1.86 Ratio) on Pontoon / Tritoon Boat Propeller Pitch, Slip % & WOT RPM Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/propeller-pitch-index/200-hp-v6-outboard-186-ratio-on-pontoon-tritoon-boat-propeller-pitch-slip-calculator.html</link>
       <guid>https://hanifsalman11.github.io/propeller-pitch-index/200-hp-v6-outboard-186-ratio-on-pontoon-tritoon-boat-propeller-pitch-slip-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/propeller-pitch-index/yamaha-outboard-prop-nut-torque-specs-propeller-pitch-slip-calculator.html</link>
       <guid>https://hanifsalman11.github.io/propeller-pitch-index/yamaha-outboard-prop-nut-torque-specs-propeller-pitch-slip-calculator.html</guid>
       <description>Calculate exact boat propeller pitch (14.25" × 17" 3-blade / 15" 4-blade), GPS speed (41.8 MPH @ 5,800 RPM), 2.00:1 gear ratio, and 10.5% prop slip for Yamaha Outboard Prop Nut Torque Specs.</description>
-    </item>
-    <item>
-      <title>Yamaha Outboard Prop Chatter Propeller Pitch, Slip % & WOT RPM Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/propeller-pitch-index/yamaha-outboard-prop-chatter-propeller-pitch-slip-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/propeller-pitch-index/yamaha-outboard-prop-chatter-propeller-pitch-slip-calculator.html</guid>
-      <description>Calculate exact boat propeller pitch (14.25" × 17" 3-blade / 15" 4-blade), GPS speed (41.8 MPH @ 5,800 RPM), 2.00:1 gear ratio, and 10.5% prop slip for Yamaha Outboard Prop Chatter.</description>
     </item>
   </channel>
 </rss>
