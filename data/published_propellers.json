@@ -1010,5 +1010,16 @@
     "mph": 50.8,
     "slip": 9.5,
     "date": "2026-11-29"
+  },
+  {
+    "prop_name": "200 HP V6 Outboard (1.86 Ratio) on High-Speed Bass Boat",
+    "slug": "200-hp-v6-outboard-186-ratio-on-high-speed-bass-boat-propeller-pitch-slip-calculator",
+    "title": "200 HP V6 Outboard (1.86 Ratio) on High-Speed Bass Boat Propeller Pitch, Slip % & WOT RPM Calculator (2026)",
+    "description": "Calculate exact boat propeller pitch (14.5\" × 21\" 3-blade / 19\" 4-blade), GPS speed (57.0 MPH @ 5,800 RPM), 1.86:1 gear ratio, and 8.0% prop slip for 200 HP V6 Outboard (1.86 Ratio) on High-Speed Bass Boat.",
+    "pitch": 21,
+    "ratio": 1.86,
+    "mph": 57.0,
+    "slip": 8.0,
+    "date": "2026-11-29"
   }
 ]
