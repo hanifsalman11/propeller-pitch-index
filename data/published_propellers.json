@@ -1021,5 +1021,16 @@
     "mph": 57.0,
     "slip": 8.0,
     "date": "2026-11-29"
+  },
+  {
+    "prop_name": "250 HP V8 Outboard (1.75 Ratio) on Pontoon / Tritoon Boat",
+    "slug": "250-hp-v8-outboard-175-ratio-on-pontoon-tritoon-boat-propeller-pitch-slip-calculator",
+    "title": "250 HP V8 Outboard (1.75 Ratio) on Pontoon / Tritoon Boat Propeller Pitch, Slip % & WOT RPM Calculator (2026)",
+    "description": "Calculate exact boat propeller pitch (14.75\" × 13\" 3-blade / 12\" 4-blade), GPS speed (35.9 MPH @ 6,000 RPM), 1.75:1 gear ratio, and 15.0% prop slip for 250 HP V8 Outboard (1.75 Ratio) on Pontoon / Tritoon Boat.",
+    "pitch": 13,
+    "ratio": 1.75,
+    "mph": 35.9,
+    "slip": 15.0,
+    "date": "2026-11-30"
   }
 ]
