@@ -1054,5 +1054,16 @@
     "mph": 49.4,
     "slip": 10.5,
     "date": "2026-12-01"
+  },
+  {
+    "prop_name": "250 HP V8 Outboard (1.75 Ratio) on Aluminum Bay / Flats Skiff",
+    "slug": "250-hp-v8-outboard-175-ratio-on-aluminum-bay-flats-skiff-propeller-pitch-slip-calculator",
+    "title": "250 HP V8 Outboard (1.75 Ratio) on Aluminum Bay / Flats Skiff Propeller Pitch, Slip % & WOT RPM Calculator (2026)",
+    "description": "Calculate exact boat propeller pitch (14.75\" × 19\" 3-blade / 17\" 4-blade), GPS speed (55.8 MPH @ 6,000 RPM), 1.75:1 gear ratio, and 9.5% prop slip for 250 HP V8 Outboard (1.75 Ratio) on Aluminum Bay / Flats Skiff.",
+    "pitch": 19,
+    "ratio": 1.75,
+    "mph": 55.8,
+    "slip": 9.5,
+    "date": "2026-12-02"
   }
 ]
