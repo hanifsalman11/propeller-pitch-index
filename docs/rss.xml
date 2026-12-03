@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/propeller-pitch-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>250 HP V8 Outboard (1.75 Ratio) on High-Speed Bass Boat Propeller Pitch, Slip % & WOT RPM Calculator (2026)</title>
+      <link>https://hanifsalman11.github.io/propeller-pitch-index/250-hp-v8-outboard-175-ratio-on-high-speed-bass-boat-propeller-pitch-slip-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/propeller-pitch-index/250-hp-v8-outboard-175-ratio-on-high-speed-bass-boat-propeller-pitch-slip-calculator.html</guid>
+      <description>Calculate exact boat propeller pitch (14.75" × 21" 3-blade / 19" 4-blade), GPS speed (62.7 MPH @ 6,000 RPM), 1.75:1 gear ratio, and 8.0% prop slip for 250 HP V8 Outboard (1.75 Ratio) on High-Speed Bass Boat.</description>
+    </item>
+    <item>
       <title>250 HP V8 Outboard (1.75 Ratio) on Aluminum Bay / Flats Skiff Propeller Pitch, Slip % & WOT RPM Calculator (2026)</title>
       <link>https://hanifsalman11.github.io/propeller-pitch-index/250-hp-v8-outboard-175-ratio-on-aluminum-bay-flats-skiff-propeller-pitch-slip-calculator.html</link>
       <guid>https://hanifsalman11.github.io/propeller-pitch-index/250-hp-v8-outboard-175-ratio-on-aluminum-bay-flats-skiff-propeller-pitch-slip-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/propeller-pitch-index/60-hp-4-stroke-outboard-233-ratio-on-aluminum-bay-flats-skiff-propeller-pitch-slip-calculator.html</link>
       <guid>https://hanifsalman11.github.io/propeller-pitch-index/60-hp-4-stroke-outboard-233-ratio-on-aluminum-bay-flats-skiff-propeller-pitch-slip-calculator.html</guid>
       <description>Calculate exact boat propeller pitch (13.25" × 19" 3-blade / 17" 4-blade), GPS speed (40.5 MPH @ 5,800 RPM), 2.33:1 gear ratio, and 9.5% prop slip for 60 HP 4-Stroke Outboard (2.33 Ratio) on Aluminum Bay / Flats Skiff.</description>
-    </item>
-    <item>
-      <title>60 HP 4-Stroke Outboard (2.33 Ratio) on Deep-V Center Console Propeller Pitch, Slip % & WOT RPM Calculator (2026)</title>
-      <link>https://hanifsalman11.github.io/propeller-pitch-index/60-hp-4-stroke-outboard-233-ratio-on-deep-v-center-console-propeller-pitch-slip-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/propeller-pitch-index/60-hp-4-stroke-outboard-233-ratio-on-deep-v-center-console-propeller-pitch-slip-calculator.html</guid>
-      <description>Calculate exact boat propeller pitch (13.25" × 17" 3-blade / 15" 4-blade), GPS speed (35.9 MPH @ 5,800 RPM), 2.33:1 gear ratio, and 10.5% prop slip for 60 HP 4-Stroke Outboard (2.33 Ratio) on Deep-V Center Console.</description>
     </item>
   </channel>
 </rss>
