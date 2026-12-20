@@ -1087,5 +1087,38 @@
     "mph": 41.8,
     "slip": 10.5,
     "date": "2026-12-12"
+  },
+  {
+    "prop_name": "140 Suzuki",
+    "slug": "140-suzuki-propeller-pitch-slip-calculator",
+    "title": "140 Suzuki Propeller Pitch, Slip % & WOT RPM Calculator (2026)",
+    "description": "Calculate exact boat propeller pitch (14.25\" × 17\" 3-blade / 15\" 4-blade), GPS speed (41.8 MPH @ 5,800 RPM), 2.00:1 gear ratio, and 10.5% prop slip for 140 Suzuki.",
+    "pitch": 17,
+    "ratio": 2.0,
+    "mph": 41.8,
+    "slip": 10.5,
+    "date": "2026-12-20"
+  },
+  {
+    "prop_name": "Mercury Outboard Prop Installation",
+    "slug": "mercury-outboard-prop-installation-propeller-pitch-slip-calculator",
+    "title": "Mercury Outboard Prop Installation Propeller Pitch, Slip % & WOT RPM Calculator (2026)",
+    "description": "Calculate exact boat propeller pitch (14.25\" × 17\" 3-blade / 15\" 4-blade), GPS speed (41.8 MPH @ 5,800 RPM), 2.00:1 gear ratio, and 10.5% prop slip for Mercury Outboard Prop Installation.",
+    "pitch": 17,
+    "ratio": 2.0,
+    "mph": 41.8,
+    "slip": 10.5,
+    "date": "2026-12-20"
+  },
+  {
+    "prop_name": "Yamaha Outboard Prop Guard",
+    "slug": "yamaha-outboard-prop-guard-propeller-pitch-slip-calculator",
+    "title": "Yamaha Outboard Prop Guard Propeller Pitch, Slip % & WOT RPM Calculator (2026)",
+    "description": "Calculate exact boat propeller pitch (14.25\" × 17\" 3-blade / 15\" 4-blade), GPS speed (41.8 MPH @ 5,800 RPM), 2.00:1 gear ratio, and 10.5% prop slip for Yamaha Outboard Prop Guard.",
+    "pitch": 17,
+    "ratio": 2.0,
+    "mph": 41.8,
+    "slip": 10.5,
+    "date": "2026-12-20"
   }
 ]
